@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новое продвижение — Marketing Zavod</title>
+  <style>
+    :root { color-scheme: light; --bg:#f4f3ee; --paper:#fffefa; --ink:#242d28; --muted:#626c65; --line:#d9ded5; --accent:#315c42; --light:#e9efe5; --error:#a33329; }
+    * { box-sizing:border-box; }
+    [hidden] { display:none !important; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    button,input,textarea,select { font:inherit; }
+    button { cursor:pointer; }
+    a { color:var(--accent); text-underline-offset:3px; }
+    :focus-visible { outline:3px solid #799a55; outline-offset:4px; }
+    .demo { padding:9px 24px; background:#e4e9de; text-align:center; font-size:12px; color:#3e5544; }
+    .shell { max-width:1200px; margin:auto; padding:0 40px; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:25px 0; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:12px; font-size:14px; font-weight:750; letter-spacing:.06em; }
+    .mark { width:32px; height:32px; display:grid; place-items:center; background:var(--accent); color:#fff; font-size:18px; border-radius:7px; }
+    .context { color:var(--muted); font-size:13px; }
+    .intro { padding:39px 0 29px; display:flex; align-items:flex-end; justify-content:space-between; gap:20px; }
+    .eyebrow { color:var(--accent); font-size:11px; font-weight:750; letter-spacing:.14em; text-transform:uppercase; margin:0 0 10px; }
+    h1 { font-size:36px; line-height:1.15; font-weight:650; letter-spacing:-.04em; margin:0 0 12px; }
+    .intro p:last-child { color:var(--muted); margin:0; max-width:570px; }
+    .quiet { border:1px solid var(--line); background:var(--paper); border-radius:8px; padding:10px 15px; color:var(--ink); white-space:nowrap; }
+    .quiet:hover { background:var(--light); }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:28px; align-items:start; padding-bottom:45px; }
+    form { background:var(--paper); border:1px solid var(--line); border-radius:14px; overflow:hidden; min-width:0; }
+    .section { padding:26px 30px; border-bottom:1px solid var(--line); }
+    h2 { font-size:18px; font-weight:650; margin:0 0 18px; display:flex; align-items:center; gap:12px; }
+    .num { color:var(--muted); font-size:12px; font-weight:500; }
+    fieldset { border:0; padding:0; margin:0; min-width:0; }
+    legend { margin-bottom:12px; font-weight:650; }
+    .modes { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:16px; }
+    .mode { position:relative; }
+    .mode input { position:absolute; opacity:0; width:1px; height:1px; }
+    .mode span { display:block; border:1px solid var(--line); padding:7px 14px; border-radius:7px; font-size:13px; cursor:pointer; }
+    .mode input:checked + span { background:var(--accent); color:white; border-color:var(--accent); }
+    .mode input:focus-visible + span { outline:3px solid #799a55; outline-offset:3px; }
+    .field { margin-top:17px; }
+    .field:first-child { margin-top:0; }
+    label.field-label { display:block; font-size:13px; font-weight:650; margin-bottom:7px; }
+    .optional { color:var(--muted); font-weight:400; }
+    input[type=url],input[type=text],input[type=number],input[type=date],textarea,select { display:block; width:100%; min-height:44px; padding:10px 12px; border:1px solid #bfc9be; border-radius:7px; background:#fff; color:var(--ink); }
+    input:disabled { background:#f0f2ec; color:#606b63; }
+    textarea { min-height:102px; resize:vertical; }
+    input[type=file] { display:block; width:100%; border:1px dashed #9daa99; padding:18px; border-radius:7px; background:#f7f8f2; }
+    input::file-selector-button { padding:7px 10px; margin-right:12px; border:1px solid var(--line); border-radius:5px; background:var(--paper); cursor:pointer; }
+    .references { margin-top:24px; padding-top:21px; border-top:1px solid var(--line); }
+    .reference-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(130px,1fr)); gap:12px; margin:15px 0 0; padding:0; list-style:none; }
+    .reference-card { min-width:0; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#fff; }
+    .reference-card img { display:block; width:100%; height:110px; object-fit:contain; background:#f0f2ec; }
+    .reference-info { padding:9px; }
+    .reference-name { display:block; font-size:12px; overflow-wrap:anywhere; }
+    .reference-remove { border:0; background:transparent; color:var(--accent); padding:7px 0 0; font-size:12px; text-decoration:underline; text-underline-offset:3px; }
+    .hint { margin:7px 0 0; color:var(--muted); font-size:12px; }
+    .choices { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .choice { display:block; position:relative; border:1px solid var(--line); border-radius:9px; padding:15px; cursor:pointer; }
+    .choice:has(input:checked) { border-color:var(--accent); background:var(--light); }
+    .choice input { accent-color:var(--accent); margin:0 7px 0 0; }
+    .choice strong { font-size:14px; }
+    .choice small { display:block; color:var(--muted); margin:8px 0 0 24px; font-size:12px; line-height:1.5; }
+    .check { display:flex; align-items:flex-start; gap:9px; font-size:13px; cursor:pointer; margin:13px 0; }
+    .check input { accent-color:var(--accent); margin:4px 0 0; flex-shrink:0; }
+    .note { border-left:3px solid #8a9e71; padding:10px 13px; background:#f0f3e9; margin-top:13px; font-size:12px; }
+    .note p { margin:0; }
+    .warning { color:var(--error); border-left-color:var(--error); background:#fcf1ec; }
+    .row { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .row .field { margin-top:0; }
+    .money { position:relative; }
+    .money input { padding-right:60px; }
+    .money span { position:absolute; right:13px; top:11px; color:var(--muted); font-size:13px; }
+    .actions { padding:23px 30px; background:#f7f8f2; }
+    .actions p { font-size:12px; margin:0 0 15px; color:var(--muted); }
+    .primary { width:100%; background:var(--accent); color:#fff; border:0; border-radius:8px; font-weight:650; padding:14px 18px; }
+    .primary:hover { background:#244832; }
+    .primary:disabled { opacity:.5; cursor:not-allowed; }
+    .action-hint { display:block; margin-top:9px; font-size:11px; text-align:center; color:var(--muted); }
+    .side { position:sticky; top:22px; }
+    .summary { border:1px solid var(--line); border-radius:12px; padding:24px; background:#ecefe6; }
+    .summary h2 { font-size:16px; margin-bottom:17px; }
+    dl { margin:0; }
+    .summary dl > div { padding:12px 0; border-top:1px solid #d6ddce; }
+    dt { color:var(--muted); font-size:12px; }
+    dd { margin:3px 0 0; font-size:14px; font-weight:600; overflow-wrap:anywhere; }
+    .summary .budget { font-size:27px; letter-spacing:-.025em; }
+    .next { padding:25px 6px; }
+    .next h2 { font-size:15px; margin-bottom:17px; }
+    .next ol { margin:0; padding-left:20px; color:var(--muted); font-size:13px; }
+    .next li { padding:0 0 13px 7px; }
+    .next li::marker { color:var(--accent); font-weight:650; }
+    .next strong { display:block; color:var(--ink); font-weight:600; }
+    .footnote { font-size:12px; color:var(--muted); padding:16px 6px; border-top:1px solid var(--line); }
+    footer { padding:0 0 28px; display:flex; justify-content:space-between; gap:15px; color:var(--muted); font-size:12px; }
+    dialog { border:1px solid var(--line); border-radius:14px; padding:28px; max-width:520px; width:calc(100% - 32px); background:var(--paper); color:var(--ink); }
+    dialog::backdrop { background:rgba(22,35,27,.45); }
+    dialog h2 { font-size:23px; margin:12px 0; }
+    dialog p { color:var(--muted); font-size:14px; }
+    dialog dl { margin:20px 0; }
+    dialog dl div { padding:8px 0; border-bottom:1px solid var(--line); }
+    .status { display:inline-block; padding:4px 9px; border-radius:4px; background:var(--light); color:var(--accent); font-size:12px; }
+    .sr { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    @media(max-width:900px) { .shell { padding:0 22px; } .layout { grid-template-columns:minmax(0,1fr) 260px; gap:18px; } .section,.actions { padding:23px; } .summary { padding:19px; } .choices { grid-template-columns:1fr; } }
+    @media(max-width:700px) { .shell { padding:0 16px; } .layout { grid-template-columns:1fr; } .side { position:static; } h1 { font-size:29px; } .intro { align-items:flex-start; flex-direction:column; padding-top:27px; } .context { max-width:120px; text-align:right; font-size:11px; } .row { grid-template-columns:1fr; gap:17px; } .section,.actions { padding:23px 19px; } footer { flex-direction:column; } }
+    @media(prefers-reduced-motion:no-preference) { button,.choice { transition:background .15s ease; } }
+  </style>
+</head>
+<body>
+  <div class="demo">Интерактивный макет · все подключения вымышленные · реклама не запускается</div>
+  <div class="shell">
+    <header>
+      <div class="brand"><span class="mark" aria-hidden="true">м</span> MARKETING ZAVOD</div>
+      <div class="context">Рабочее пространство / Full Relax</div>
+    </header>
+    <main>
+      <div class="intro">
+        <div><p class="eyebrow">Новая кампания</p><h1>Расскажите о вашем продукте.</h1><p>Задайте цель и бюджет. Мы подготовим объявления и запустим продвижение на подключённой площадке.</p></div>
+        <button type="button" class="quiet" id="fill-example">Пример: спа-салон</button>
+      </div>
+      <div class="layout">
+        <form id="campaign-form">
+          <section class="section" aria-labelledby="product-title">
+            <h2 id="product-title"><span class="num">01</span> Что будем продвигать?</h2>
+            <fieldset>
+              <legend class="sr">Способ описания продукта</legend>
+              <div class="modes">
+                <label class="mode"><input type="radio" name="source-mode" value="url" checked><span>Ссылка на страницу</span></label>
+                <label class="mode"><input type="radio" name="source-mode" value="text"><span>Описание</span></label>
+                <label class="mode"><input type="radio" name="source-mode" value="file"><span>Текстовый файл</span></label>
+              </div>
+            </fieldset>
+            <div id="source-url-panel">
+              <label class="field-label" for="source-url">Страница продукта</label>
+              <input id="source-url" name="source-url" type="url" placeholder="https://your-site.com/product" required aria-describedby="source-help">
+              <p class="hint" id="source-help">Возьмём описание с одной страницы. Если сведений не хватит, запросим уточнение.</p>
+            </div>
+            <div id="source-text-panel" hidden>
+              <label class="field-label" for="source-text">Описание продукта или услуги</label>
+              <textarea id="source-text" name="source-text" maxlength="10000" disabled placeholder="Что вы предлагаете, для кого и чем это интересно?" aria-describedby="text-help"></textarea>
+              <p class="hint" id="text-help">Например: двухчасовая спа-программа с массажем и уходом за телом.</p>
+            </div>
+            <div id="source-file-panel" hidden>
+              <label class="field-label" for="source-file">Файл с описанием</label>
+              <input id="source-file" name="source-file" type="file" accept=".txt,text/plain" disabled aria-describedby="file-help file-status">
+              <p class="hint" id="file-help">Текстовый файл .txt в UTF-8, до 100 КБ.</p>
+              <p class="hint" id="file-status" role="status"></p>
+            </div>
+            <div class="references">
+              <label class="field-label" for="reference-files">Картинки-референсы <span class="optional">· необязательно</span></label>
+              <p class="hint" id="references-help" style="margin-bottom:12px">Добавьте примеры стиля, цвета или композиции, которые вам нравятся. Используем их как ориентир при создании объявлений.</p>
+              <input id="reference-files" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" multiple aria-describedby="references-help references-limits references-status">
+              <p class="hint" id="references-limits">До 5 изображений · JPG, PNG или WebP · до 5 МБ каждое. Можно добавлять в несколько приёмов.</p>
+              <p class="hint" id="references-status" role="status" aria-live="polite"></p>
+              <ul class="reference-grid" id="reference-previews" aria-label="Добавленные референсы"></ul>
+              <div class="field" id="reference-note-field" hidden>
+                <label class="field-label" for="reference-note">Пояснение к референсам <span class="optional">· необязательно</span></label>
+                <textarea id="reference-note" maxlength="1500" placeholder="Например: из первого референса взять тёплую палитру, из второго — минимализм и много свободного пространства. Текст и логотипы не использовать."></textarea>
+              </div>
+            </div>
+          </section>
+          <section class="section" aria-labelledby="goal-title">
+            <h2 id="goal-title"><span class="num">02</span> Какой результат вам нужен?</h2>
+            <fieldset>
+              <legend class="sr">Цель продвижения</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="goal" value="traffic" checked><strong>Посетители сайта</strong><small>Привести людей на страницу продукта или услуги.</small></label>
+                <label class="choice"><input type="radio" name="goal" value="leads"><strong>Заявки от клиентов</strong><small>Получить контакты людей, заинтересованных в предложении.</small></label>
+              </div>
+            </fieldset>
+            <label class="check" id="same-url-wrap"><input type="checkbox" id="same-url" checked>Вести людей на страницу продукта из первого шага</label>
+            <div class="field" id="destination-field">
+              <label class="field-label" for="destination">Куда вести людей</label>
+              <input id="destination" name="destination" type="url" disabled placeholder="https://your-site.com/offer">
+              <p class="hint" id="destination-hint">Используется ссылка из первого шага.</p>
+            </div>
+            <div id="lead-settings" class="field" hidden>
+              <label class="field-label" for="lead-form">Подключённая форма для заявок</label>
+              <select id="lead-form" name="lead-form" disabled aria-describedby="lead-status">
+                <option value="">Выберите подключённую форму</option>
+                <option value="spa-booking">Запись на спа-программу · демо</option>
+              </select>
+              <div class="note" id="lead-status" role="status"></div>
+            </div>
+          </section>
+          <section class="section" aria-labelledby="limits-title">
+            <h2 id="limits-title"><span class="num">03</span> Где и в каких пределах?</h2>
+            <div class="field">
+              <label class="field-label" for="geography">Где искать клиентов</label>
+              <input id="geography" name="geography" type="text" required maxlength="200" placeholder="Город, район или регион">
+              <p class="hint">Для локального бизнеса укажите район, в котором работаете.</p>
+            </div>
+            <div class="row field">
+              <div class="field">
+                <label class="field-label" for="budget">Максимальный бюджет</label>
+                <div class="money"><input id="budget" name="budget" type="number" min="0.01" max="1000000000" step="0.01" required placeholder="1 500" aria-describedby="budget-help"><span>AED</span></div>
+                <p class="hint" id="budget-help">На всю рекламу. Валюта демо-аккаунта. Генерация учитывается отдельно.</p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="deadline">Дедлайн <span class="optional">· необязательно</span></label>
+                <input id="deadline" name="deadline" type="date" aria-describedby="deadline-help">
+                <p class="hint" id="deadline-help">Последний день размещения. Если срока нет, оставьте пустым.</p>
+              </div>
+            </div>
+          </section>
+          <section class="section" aria-labelledby="wishes-title">
+            <h2 id="wishes-title"><span class="num">04</span> Что ещё учесть?</h2>
+            <label class="field-label" for="wishes">Пожелания <span class="optional">· необязательно</span></label>
+            <textarea id="wishes" name="wishes" maxlength="3000" placeholder="Для какой аудитории, какие преимущества подчеркнуть, чего не обещать…"></textarea>
+            <p class="hint">Например: спокойный тон, акцент на отдыхе после работы, без обещаний лечебного эффекта.</p>
+          </section>
+          <div class="actions">
+            <p>Система подготовит материалы и автоматически запустит рекламу в пределах вашего бюджета. Длительность и количество вариантов предложим сами.</p>
+            <button type="submit" class="primary" id="submit-button">Подготовить и запустить <span aria-hidden="true">→</span></button>
+            <span class="action-hint" id="submit-help">В этом макете откроется только пример принятого задания.</span>
+          </div>
+        </form>
+        <aside class="side" aria-label="Параметры продвижения">
+          <div class="summary">
+            <p class="eyebrow">Ваше продвижение</p>
+            <h2>Одна цель. Заданный бюджет.</h2>
+            <dl>
+              <div><dt>Цель</dt><dd id="summary-goal">Посетители сайта</dd></div>
+              <div><dt>География</dt><dd id="summary-geography">Укажите город или район</dd></div>
+              <div><dt>Лимит расходов на рекламу</dt><dd id="summary-budget" class="budget">— AED</dd></div>
+              <div><dt>Последний день размещения</dt><dd id="summary-deadline">Не ограничен</dd></div>
+              <div><dt>Настройки проекта · демо</dt><dd>Одна площадка · один аккаунт</dd><dt style="margin-top:5px">Объявления на английском<br>Текст + статичное изображение</dt></div>
+            </dl>
+          </div>
+          <div class="next">
+            <h2>Дальше — работа системы</h2>
+            <ol>
+              <li><strong>Изучим продукт</strong>Уточним детали, если информации недостаточно.</li>
+              <li><strong>Составим план</strong>Подберём гипотезы, варианты и рекомендуемый срок.</li>
+              <li><strong>Создадим объявления</strong>Подготовим и проверим тексты и изображения.</li>
+              <li><strong>Передадим на запуск</strong>Покажем статус площадки, включая модерацию или отказ.</li>
+            </ol>
+          </div>
+          <div class="footnote">Количество переходов или заявок заранее задавать не нужно. Конкретное число результатов не гарантируется.</div>
+        </aside>
+      </div>
+    </main>
+    <footer><span>Marketing Zavod · сценарий 01</span><a href="01-campaing-start.md">Описание сценария и полей</a><button type="button" id="clear-form" class="quiet">Очистить форму</button></footer>
+  </div>
+  <dialog id="result-dialog" aria-labelledby="result-title" aria-describedby="result-description">
+    <span class="status">Пример состояния: принято в подготовку</span>
+    <h2 id="result-title">Вот с чем начнёт система</h2>
+    <p id="result-description">Это демонстрация. Задание не отправлено, реклама не запущена и расходы не списываются.</p>
+    <dl id="result-details"></dl>
+    <p>В продукте здесь появятся идентификатор задания и ход подготовки. Запуск подтвердится отдельно — по статусу рекламной площадки.</p>
+    <button type="button" class="primary" id="close-dialog">Вернуться к форме</button>
+  </dialog>
+  <noscript><p class="demo">Для переключения полей и просмотра резюме включите JavaScript. Это локальный макет.</p></noscript>
+  <script>
+    'use strict';
+    const $ = id => document.getElementById(id);
+    const form = $('campaign-form');
+    const demoUrl = 'https://full-relax.example/spa';
+    const mode = () => form.querySelector('[name="source-mode"]:checked').value;
+    const goal = () => form.querySelector('[name="goal"]:checked').value;
+    const sourceFields = {url:$('source-url'), text:$('source-text'), file:$('source-file')};
+    let fileText = '', fileLoading = false, fileReadVersion = 0;
+    let references = [], referencesLoading = false, referenceVersion = 0;
+    const now = new Date();
+    $('deadline').min = [now.getFullYear(), String(now.getMonth()+1).padStart(2,'0'), String(now.getDate()).padStart(2,'0')].join('-');
+    const money = n => new Intl.NumberFormat('ru-RU', {maximumFractionDigits:2}).format(n) + ' AED';
+    const goalLabel = () => goal() === 'leads' ? 'Заявки от клиентов' : 'Посетители сайта';
+    const effectiveDestination = () => mode() === 'url' && $('same-url').checked ? $('source-url').value.trim() : $('destination').value.trim();
+    function webUrl(value) {
+      try { const u = new URL(value); return ['http:','https:'].includes(u.protocol) && !!u.hostname && !u.username && !u.password; } catch { return false; }
+    }
+    function samePage(a,b) {
+      try { const x=new URL(a), y=new URL(b); return x.origin === y.origin && x.pathname.replace(/\/$/,'') === y.pathname.replace(/\/$/,''); } catch { return false; }
+    }
+    function update() {
+      const currentMode=mode(), leads=goal()==='leads';
+      for (const [key,input] of Object.entries(sourceFields)) {
+        const active=key===currentMode;
+        $('source-'+key+'-panel').hidden=!active;
+        input.disabled=!active; input.required=active;
+      }
+      $('same-url-wrap').hidden=currentMode!=='url';
+      const reuse=currentMode==='url' && $('same-url').checked;
+      $('destination').disabled=reuse; $('destination').required=!reuse;
+      if (reuse) $('destination').value=$('source-url').value;
+      $('destination-hint').textContent=reuse ? 'Используется ссылка из первого шага.' : 'Страница, на которую попадёт человек после нажатия на объявление.';
+      $('lead-settings').hidden=!leads; $('lead-form').disabled=!leads; $('lead-form').required=leads;
+      let blocked=false, leadMessage='';
+      if (leads) {
+        if (!$('lead-form').value) { blocked=true; leadMessage='Выберите подключённую форму. Если её ещё нет, сначала настройте форму и отслеживание отправки в проекте.'; }
+        else if (!samePage(effectiveDestination(),demoUrl)) { blocked=true; leadMessage='Демо-форма подключена к '+demoUrl+'. Укажите эту страницу или выберите другое подключение в реальном продукте.'; }
+        else leadMessage='Демо-подключение: '+demoUrl+' · учитывается успешная отправка контактов. Это заявка, а не оплаченный визит.';
+      }
+      $('lead-status').textContent=leadMessage;
+      $('lead-status').classList.toggle('warning',blocked);
+      $('lead-form').setCustomValidity(blocked ? leadMessage : '');
+      const reading=currentMode==='file' && fileLoading;
+      $('submit-button').disabled=blocked || reading || referencesLoading;
+      $('submit-help').textContent=referencesLoading ? 'Проверяем изображения…' : reading ? 'Читаем текстовый файл…' : blocked ? 'Для заявок нужна подключённая форма на странице назначения.' : 'В этом макете откроется только пример принятого задания.';
+      $('summary-goal').textContent=goalLabel();
+      $('summary-geography').textContent=$('geography').value.trim() || 'Укажите город или район';
+      const budget=$('budget').valueAsNumber;
+      $('summary-budget').textContent=Number.isFinite(budget) && budget>0 ? money(budget) : '— AED';
+      $('summary-deadline').textContent=$('deadline').value ? new Date($('deadline').value+'T12:00:00').toLocaleDateString('ru-RU') : 'Не ограничен';
+    }
+    form.addEventListener('input', e => {
+      if (e.target !== $('source-file') && e.target.setCustomValidity) e.target.setCustomValidity('');
+      update();
+    });
+    form.addEventListener('change', update);
+    function renderReferences() {
+      $('reference-previews').replaceChildren();
+      references.forEach(reference => {
+        const card=document.createElement('li'), img=document.createElement('img'), info=document.createElement('div'), name=document.createElement('span'), remove=document.createElement('button');
+        card.className='reference-card'; info.className='reference-info'; name.className='reference-name'; remove.className='reference-remove';
+        img.src=reference.url; img.alt='Референс: '+reference.file.name;
+        name.textContent=reference.file.name; remove.type='button'; remove.textContent='Удалить'; remove.setAttribute('aria-label','Удалить '+reference.file.name);
+        remove.addEventListener('click', () => {
+          URL.revokeObjectURL(reference.url);
+          references=references.filter(item => item!==reference);
+          renderReferences();
+          $('references-status').textContent='Добавлено: '+references.length+' из 5.';
+          $('references-status').style.color='var(--muted)';
+          $('reference-files').focus();
+        });
+        info.append(name,remove); card.append(img,info); $('reference-previews').append(card);
+      });
+      $('reference-note-field').hidden=references.length===0;
+      $('reference-note').disabled=references.length===0;
+    }
+    $('reference-files').addEventListener('change', async () => {
+      const version=++referenceVersion, files=[...$('reference-files').files], errors=[];
+      referencesLoading=true; $('reference-files').disabled=true;
+      $('references-status').textContent='Проверяем изображения…'; update();
+      for (const file of files) {
+        if (version!==referenceVersion) return;
+        if (references.some(item => item.file.name===file.name && item.file.size===file.size && item.file.lastModified===file.lastModified)) continue;
+        if (references.length>=5) { errors.push('Можно добавить не больше 5 изображений.'); break; }
+        if (!['image/jpeg','image/png','image/webp'].includes(file.type)) { errors.push(file.name+': нужен JPG, PNG или WebP.'); continue; }
+        if (file.size>5*1024*1024) { errors.push(file.name+': файл больше 5 МБ.'); continue; }
+        const url=URL.createObjectURL(file), img=new Image();
+        try {
+          img.src=url; await img.decode();
+          if (version!==referenceVersion) { URL.revokeObjectURL(url); return; }
+          references.push({file,url});
+        } catch { URL.revokeObjectURL(url); errors.push(file.name+': не удалось прочитать изображение.'); }
+      }
+      if (version!==referenceVersion) return;
+      referencesLoading=false; $('reference-files').disabled=false; $('reference-files').value='';
+      renderReferences();
+      $('references-status').textContent='Добавлено: '+references.length+' из 5. '+errors.join(' ');
+      $('references-status').style.color=errors.length ? 'var(--error)' : 'var(--muted)'; update();
+    });
+    $('source-file').addEventListener('change', async () => {
+      const version=++fileReadVersion, file=$('source-file').files[0];
+      fileText=''; fileLoading=false; $('file-status').textContent=''; $('source-file').setCustomValidity('');
+      if (!file) { update(); return; }
+      let error='';
+      if (!/\.txt$/i.test(file.name)) error='Выберите текстовый файл с расширением .txt.';
+      else if (file.size>100*1024) error='Файл больше 100 КБ. Сократите описание.';
+      if (!error) {
+        fileLoading=true; update();
+        try {
+          const bytes=await file.arrayBuffer();
+          if (version!==fileReadVersion) return;
+          fileText=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+          if (!fileText.trim()) error='Файл пустой. Добавьте описание продукта.';
+          else if (fileText.includes('\u0000')) error='Нужен обычный текстовый файл UTF-8.';
+        } catch { error='Не удалось прочитать UTF-8 текст. Выберите другой файл или вставьте описание вручную.'; }
+      }
+      if (version!==fileReadVersion) return;
+      fileLoading=false;
+      if (error) fileText='';
+      $('source-file').setCustomValidity(error);
+      $('file-status').textContent=error || file.name+' · '+fileText.length.toLocaleString('ru-RU')+' символов · прочитан локально';
+      $('file-status').style.color=error ? 'var(--error)' : 'var(--muted)';
+      update();
+    });
+    function clear() {
+      ++referenceVersion; referencesLoading=false;
+      references.forEach(reference => URL.revokeObjectURL(reference.url)); references=[];
+      $('reference-files').disabled=false; $('references-status').textContent='';
+      ++fileReadVersion; fileText=''; fileLoading=false; form.reset();
+      renderReferences();
+      for (const input of form.elements) if (input.setCustomValidity) input.setCustomValidity('');
+      $('file-status').textContent=''; update();
+    }
+    $('clear-form').addEventListener('click', () => { clear(); $('source-url').focus(); });
+    $('fill-example').addEventListener('click', () => {
+      clear();
+      $('source-url').value=demoUrl;
+      $('source-text').value='Full Relax — двухчасовая спа-программа с массажем и уходом за телом. Салон в Dubai Marina. Предварительная запись на сайте.';
+      form.querySelector('[name="goal"][value="leads"]').checked=true;
+      $('lead-form').value='spa-booking';
+      $('geography').value='Дубай, Dubai Marina'; $('budget').value='1500';
+      $('wishes').value='Акцент на отдыхе после работы. Спокойный тон. Не обещать лечебного эффекта.';
+      update(); $('source-url').focus();
+    });
+    form.addEventListener('submit', event => {
+      event.preventDefault(); update();
+      if ($('submit-button').disabled) return;
+      if (mode()==='url') $('source-url').setCustomValidity(webUrl($('source-url').value.trim()) ? '' : 'Введите полную ссылку, начинающуюся с https:// или http://.');
+      if (!$('destination').disabled) $('destination').setCustomValidity(webUrl($('destination').value.trim()) ? '' : 'Введите полную HTTP(S)-ссылку на страницу назначения.');
+      if (mode()==='text') $('source-text').setCustomValidity($('source-text').value.trim() ? '' : 'Опишите продукт или услугу.');
+      $('geography').setCustomValidity($('geography').value.trim() ? '' : 'Укажите город, район или регион.');
+      if (!form.reportValidity()) return;
+      const source=mode()==='url' ? $('source-url').value.trim() : mode()==='text' ? $('source-text').value.trim() : $('source-file').files[0].name+' ('+fileText.length+' символов)';
+      const details=[['Продукт',source],['Цель',goalLabel()],['Страница',effectiveDestination()],['География',$('geography').value.trim()],['Лимит рекламы',money($('budget').valueAsNumber)],['Дедлайн',$('summary-deadline').textContent],['Язык объявлений','Английский']];
+      if (goal()==='leads') details.push(['Форма','Запись на спа-программу · демо']);
+      if ($('wishes').value.trim()) details.push(['Пожелания',$('wishes').value.trim()]);
+      if (references.length) {
+        details.push(['Картинки-референсы',references.map(reference=>reference.file.name).join(', ')]);
+        if ($('reference-note').value.trim()) details.push(['Пояснение к референсам',$('reference-note').value.trim()]);
+      }
+      $('result-details').replaceChildren();
+      for (const [label,value] of details) {
+        const row=document.createElement('div'), term=document.createElement('dt'), description=document.createElement('dd');
+        term.textContent=label; description.textContent=value; row.append(term,description); $('result-details').append(row);
+      }
+      $('result-dialog').showModal();
+    });
+    $('close-dialog').addEventListener('click', () => $('result-dialog').close());
+    renderReferences(); update();
+  </script>
+</body>
+</html>
