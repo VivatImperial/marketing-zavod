@@ -1,0 +1,24 @@
+{
+  "id": "campaign-123",
+  "project_id": "project-42",
+  "created_by": "user-1",
+  "created_at": "2026-12-11T12:00:00Z",
+  "updated_at": "2026-12-11T12:00:00Z",
+
+  "name": "Продвижение спа-салона",
+  "product_url": "https://full-relax.example",
+  "goal": "website_leads",
+  "destination_url": "https://full-relax.example/booking",
+  "lead_form_id": "form-15",
+  "ad_account_id": "account-8",
+
+  "geography": "Дубай",
+  "ad_budget_limit": 1500,
+  "currency": "AED",
+
+  "reference_ids": ["image-101", "image-102"],
+  "reference_notes": "Тёплая палитра, минимализм",
+
+  "parameters_version": 1,
+  "status": "awaiting_preparation"
+}
