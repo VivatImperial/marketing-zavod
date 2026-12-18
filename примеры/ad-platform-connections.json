@@ -1,0 +1,16 @@
+[
+  {
+    "id": "connection-1",
+    "ad_account_id": "account-8",
+    "platform": "yandex_direct",
+    "external_account_id": "example-direct-account-123",
+    "name": "Full Relax — Яндекс Директ"
+  },
+  {
+    "id": "connection-2",
+    "ad_account_id": "account-8",
+    "platform": "google_ads",
+    "external_account_id": "example-google-account-456",
+    "name": "Full Relax — Google Ads"
+  }
+]

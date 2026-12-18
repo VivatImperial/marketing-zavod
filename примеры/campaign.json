@@ -1,0 +1,55 @@
+{
+  "campaign": {
+    "id": "campaign-123",
+    "name": "Full Relax — продвижение массажа",
+    "project_id": "project-42",
+    "created_by": "user-1",
+    "launch_request_id": "launch-request-456",
+    "plan_id": "plan-123"
+  },
+  "form_parameters": {
+    "product_input": {
+      "type": "text",
+      "text": "Full Relax — спа-салон. Продвигаем двухчасовую программу массажа и отдыха."
+    },
+    "goal": "website_leads",
+    "destination_url": "https://full-relax.example/booking",
+    "lead_form_id": "form-15",
+    "geography": "Дубай",
+    "deadline": null,
+    "reference_ids": [
+      "asset-101",
+      "asset-102"
+    ],
+    "reference_notes": "Пастельные цвета, мягкий свет, спокойная атмосфера.",
+    "requirements": "Акцент на отдыхе. Не обещать лечебного эффекта."
+  },
+  "advertising": {
+    "ad_account_id": "account-8",
+    "ad_budget_limit": 1500,
+    "currency": "AED"
+  },
+  "state": {
+    "status": "stopped",
+    "failure": null,
+    "timestamps": {
+      "created_at": "2026-12-14T10:00:00Z",
+      "started_at": "2026-12-14T10:00:02Z",
+      "updated_at": "2026-12-14T10:03:08Z",
+      "status_changed_at": "2026-12-14T10:03:08Z",
+      "launch_confirmed_at": null
+    },
+    "stop": {
+      "stop_requested": true,
+      "stop_requested_at": "2026-12-14T10:03:00Z",
+      "stop_requested_by": "user-1",
+      "stop_reason": "Пользователь остановил кампанию",
+      "stopped_at": "2026-12-14T10:03:08Z"
+    }
+  },
+  "credits": {
+    "subscription_id": "subscription-1",
+    "ad_reservation_request_id": "reserve-ads-campaign-123",
+    "ad_reservation_id": "reservation-ads-123"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "example": "Состояние Credits DB после подтверждённой остановки кампании из campaign.json: один проверенный вариант готов, остальные работы окончательно остановлены; показы не начинались. Неиспользованные резервы освобождены. Цена подписки и лимиты условные; отдельной оплаты генераций и наценки нет.",
+  "plans": [
+    {
+      "id": "business",
+      "name": "Business",
+      "billing_period": "month",
+      "subscription_price": 2000,
+      "currency": "AED",
+      "included_variants": 100,
+      "included_ad_spend": 1500
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "subscription-1",
+      "user_id": "user-1",
+      "plan_id": "business",
+      "status": "active",
+      "external_customer_id": "example-customer-user-1",
+      "external_subscription_id": "example-subscription-user-1"
+    }
+  ],
+  "period_limits": [
+    {
+      "id": "limit-variants-december",
+      "subscription_id": "subscription-1",
+      "period_start": "2026-12-01",
+      "period_end": "2027-01-01",
+      "paid_invoice_id": "example-paid-invoice-december",
+      "resource": "variant",
+      "unit": "variant",
+      "granted": 100
+    },
+    {
+      "id": "limit-ads-december",
+      "subscription_id": "subscription-1",
+      "period_start": "2026-12-01",
+      "period_end": "2027-01-01",
+      "paid_invoice_id": "example-paid-invoice-december",
+      "resource": "ad_spend",
+      "unit": "AED",
+      "granted": 1500
+    }
+  ],
+  "reservations": [
+    {
+      "id": "reservation-ads-123",
+      "period_limit_id": "limit-ads-december",
+      "campaign_id": "campaign-123",
+      "request_id": "reserve-ads-campaign-123",
+      "reserved_remaining": 0,
+      "consumed": 0,
+      "status": "released"
+    },
+    {
+      "id": "reservation-variant-1",
+      "period_limit_id": "limit-variants-december",
+      "campaign_id": "campaign-123",
+      "plan_id": "plan-123",
+      "variant_id": "variant-1",
+      "request_id": "reserve-variants-plan-123",
+      "reserved_remaining": 0,
+      "consumed": 1,
+      "status": "consumed"
+    },
+    {
+      "id": "reservation-variant-2",
+      "period_limit_id": "limit-variants-december",
+      "campaign_id": "campaign-123",
+      "plan_id": "plan-123",
+      "variant_id": "variant-2",
+      "request_id": "reserve-variants-plan-123",
+      "reserved_remaining": 0,
+      "consumed": 0,
+      "status": "released"
+    },
+    {
+      "id": "reservation-variant-3",
+      "period_limit_id": "limit-variants-december",
+      "campaign_id": "campaign-123",
+      "plan_id": "plan-123",
+      "variant_id": "variant-3",
+      "request_id": "reserve-variants-plan-123",
+      "reserved_remaining": 0,
+      "consumed": 0,
+      "status": "released"
+    }
+  ]
+}

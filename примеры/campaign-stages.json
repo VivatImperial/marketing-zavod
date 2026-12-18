@@ -1,0 +1,38 @@
+[
+  {
+    "campaign_id": "campaign-123",
+    "stage": "research",
+    "status": "completed",
+    "status_changed_at": "2026-12-14T10:02:00Z"
+  },
+  {
+    "campaign_id": "campaign-123",
+    "stage": "text_generation",
+    "status": "completed",
+    "status_changed_at": "2026-12-14T10:02:40Z"
+  },
+  {
+    "campaign_id": "campaign-123",
+    "stage": "image_generation",
+    "status": "stopped",
+    "status_changed_at": "2026-12-14T10:03:08Z"
+  },
+  {
+    "campaign_id": "campaign-123",
+    "stage": "validation",
+    "status": "stopped",
+    "status_changed_at": "2026-12-14T10:03:08Z"
+  },
+  {
+    "campaign_id": "campaign-123",
+    "stage": "publication",
+    "status": "not_started",
+    "status_changed_at": null
+  },
+  {
+    "campaign_id": "campaign-123",
+    "stage": "moderation",
+    "status": "not_started",
+    "status_changed_at": null
+  }
+]
