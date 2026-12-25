@@ -1077,15 +1077,504 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="BfrhYiCyycrEvQKv-rJU" name="Страница-4">
-    <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <diagram id="BfrhYiCyycrEvQKv-rJU" name="4. После второй защиты">
+    <mxGraphModel dx="3250" dy="2995" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="q8PDa8VMotE3lt-klDMf-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="80" width="80" x="160" y="180" as="geometry" />
+        <mxCell id="C6o_F4HICWBjY8uVXr8q-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#F2F4F7;strokeColor=#98A2B3;strokeWidth=1.2;fontColor=#1B1F24;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Пользователь&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="178" x="250" y="-140" as="geometry" />
+        </mxCell>
+        <mxCell id="OZvrKdnbGpnSZbOJ89zF-2" edge="1" parent="1" source="C6o_F4HICWBjY8uVXr8q-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fontSize=12;" target="OZvrKdnbGpnSZbOJ89zF-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C6o_F4HICWBjY8uVXr8q-2" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F2F4F7;strokeColor=#98A2B3;strokeWidth=1.2;fontColor=#1B1F24;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Web UI&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;форма запуска,&lt;br&gt;статусы и объявления&lt;/font&gt;" vertex="1">
+          <mxGeometry height="86" width="178" x="250" y="-22" as="geometry" />
+        </mxCell>
+        <mxCell id="C6o_F4HICWBjY8uVXr8q-3" edge="1" parent="1" source="C6o_F4HICWBjY8uVXr8q-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#334155;fontSize=12;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;" target="C6o_F4HICWBjY8uVXr8q-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ogfQgNFzKn8VIwh0FRpD-2" edge="1" parent="1" source="OZvrKdnbGpnSZbOJ89zF-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fontSize=12;" target="ogfQgNFzKn8VIwh0FRpD-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OZvrKdnbGpnSZbOJ89zF-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E7F6EC;strokeColor=#55A673;strokeWidth=1.5;fontColor=#1B1F24;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;BFF / API Gateway&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;auth на периметре,&lt;br&gt;валидация формы,&lt;br&gt;агрегация экранов&lt;/font&gt;" vertex="1">
+          <mxGeometry height="98" width="190" x="520" y="-28" as="geometry" />
+        </mxCell>
+        <mxCell id="F4UsJ-OUr130t66ZRuRw-2" edge="1" parent="1" source="ogfQgNFzKn8VIwh0FRpD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fontSize=12;" target="vXlJ6cXJQG6CGa7rQZXt-2" value="резерв бюджета; освобождение остатков">
+          <mxGeometry relative="1" x="-0.175" y="-10" as="geometry">
+            <mxPoint y="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="1012.5" y="337" />
+              <mxPoint x="1190" y="337" />
+              <mxPoint x="1190" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ogfQgNFzKn8VIwh0FRpD-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCE8FF;strokeColor=#4A78D6;strokeWidth=1.8;fontColor=#0F172A;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Campaigns Service&lt;/b&gt;&lt;br&gt;приём, общее состояние,&lt;br&gt;координация остановки" vertex="1">
+          <mxGeometry height="66" width="230" x="840" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="S6_mN9dCcnFtdUzG-HNY-1" parent="1" style="swimlane;startSize=28;fillColor=#FAF7FF;strokeColor=#C9B8F5;strokeWidth=1.2;fontStyle=1;fontSize=12;fontColor=#4C3585;fontFamily=Helvetica;pointerEvents=0;html=1;rounded=1;absoluteArcSize=1;arcSize=8;" value="Мастер-система кампаний" vertex="1">
+          <mxGeometry height="202" width="410" x="750" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="S6_mN9dCcnFtdUzG-HNY-2" parent="S6_mN9dCcnFtdUzG-HNY-1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F3EEFF;strokeColor=#9D84E8;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Campaigns CRUD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="280" x="65" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="S6_mN9dCcnFtdUzG-HNY-3" parent="S6_mN9dCcnFtdUzG-HNY-1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#F3EEFF;strokeColor=#9D84E8;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Campaigns DB&lt;/b&gt;&lt;br&gt;campaigns, campaign_stages, research,&lt;br&gt;plans, accounts, connections,&lt;br&gt;outbox, preparation_controls" vertex="1">
+          <mxGeometry height="72" width="280" x="65" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="S6_mN9dCcnFtdUzG-HNY-4" edge="1" parent="S6_mN9dCcnFtdUzG-HNY-1" source="S6_mN9dCcnFtdUzG-HNY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#7C5CC4;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;" target="S6_mN9dCcnFtdUzG-HNY-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FhHx3HAY7JDZsxfV9u2Z-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F2F4F7;strokeColor=#98A2B3;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Яндекс Директ API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;внешняя площадка&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="225" x="3970" y="692" as="geometry" />
+        </mxCell>
+        <mxCell id="kY_wWi2KaYeCseyb_CPB-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F2F4F7;strokeColor=#98A2B3;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;font style=&quot;&quot;&gt;&lt;b&gt;Внешняя платёжная система &lt;/b&gt;(например&amp;nbsp;Stripe Billing)&lt;/font&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="225" x="845" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="F4UsJ-OUr130t66ZRuRw-7" edge="1" parent="1" source="vXlJ6cXJQG6CGa7rQZXt-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fontSize=12;" target="F4UsJ-OUr130t66ZRuRw-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vXlJ6cXJQG6CGa7rQZXt-2" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCE8FF;strokeColor=#4A78D6;strokeWidth=1.8;fontColor=#0F172A;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Credit Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;заведует лимитами денег на кампании, следит за исчерпанием&lt;/span&gt;" vertex="1">
+          <mxGeometry height="66" width="230" x="1740" y="626" as="geometry" />
+        </mxCell>
+        <mxCell id="F4UsJ-OUr130t66ZRuRw-1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#4FA396;strokeWidth=1.5;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;font style=&quot;&quot;&gt;&lt;b&gt;Адаптер биллинга&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="180" x="855" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="F4UsJ-OUr130t66ZRuRw-3" parent="1" style="swimlane;startSize=28;fillColor=#FAF7FF;strokeColor=#C9B8F5;strokeWidth=1.2;fontStyle=1;fontSize=12;fontColor=#4C3585;fontFamily=Helvetica;pointerEvents=0;html=1;rounded=1;absoluteArcSize=1;arcSize=8;" value="Мастер-система кредитов внутри контура" vertex="1">
+          <mxGeometry height="202" width="410" x="1650" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="F4UsJ-OUr130t66ZRuRw-4" parent="F4UsJ-OUr130t66ZRuRw-3" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F3EEFF;strokeColor=#9D84E8;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Credits CRUD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="280" x="65" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="F4UsJ-OUr130t66ZRuRw-5" parent="F4UsJ-OUr130t66ZRuRw-3" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#F3EEFF;strokeColor=#9D84E8;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Credits DB&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;plans, subscriptions, period_limits, reservations&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="280" x="65" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="F4UsJ-OUr130t66ZRuRw-6" edge="1" parent="F4UsJ-OUr130t66ZRuRw-3" source="F4UsJ-OUr130t66ZRuRw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#7C5CC4;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;" target="F4UsJ-OUr130t66ZRuRw-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-relay" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#4FA396;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Campaigns Outbox Relay&lt;/b&gt;&lt;br&gt;доставка по типу сообщения; без бизнес-решений" vertex="1">
+          <mxGeometry height="86" width="250" x="1470" y="-220" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-research-queue" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#D6AD52;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Очередь подготовки кампаний&lt;/b&gt;" vertex="1">
+          <mxGeometry height="86" width="230" x="1990" y="-220" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-research" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCE8FF;strokeColor=#4A78D6;strokeWidth=1.8;fontColor=#0F172A;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Research &amp;amp; Planning&lt;/b&gt;&lt;br&gt;составляет план; задаёт работы генераторам" vertex="1">
+          <mxGeometry height="86" width="270" x="2470" y="-220" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-generation-topic" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#D6AD52;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Топик генерации вариантов&lt;/b&gt;&lt;br&gt;одно задание = текст + изображение" vertex="1">
+          <mxGeometry height="110" width="230" x="2990" y="-220" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-text-generator" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCE8FF;strokeColor=#4A78D6;strokeWidth=1.8;fontColor=#0F172A;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Text Generator&lt;/b&gt;&lt;br&gt;берёт задачу и генерирует текст&lt;br&gt;для варианта" vertex="1">
+          <mxGeometry height="86" width="270" x="3370" y="-220" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-image-generator" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCE8FF;strokeColor=#4A78D6;strokeWidth=1.8;fontColor=#0F172A;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Image Generator&lt;/b&gt;&lt;br&gt;берёт задачу и генерирует&lt;br&gt;изображение для варианта" vertex="1">
+          <mxGeometry height="86" width="270" x="3370" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-materials-master" parent="1" style="swimlane;startSize=28;fillColor=#FAF7FF;strokeColor=#C9B8F5;strokeWidth=1.2;fontStyle=1;fontSize=12;fontColor=#4C3585;fontFamily=Helvetica;pointerEvents=0;html=1;rounded=1;absoluteArcSize=1;arcSize=8;" value="Мастер-система материалов" vertex="1">
+          <mxGeometry height="225" width="410" x="3850" y="-130" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-materials-crud" parent="credit-flow-20261216-materials-master" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F3EEFF;strokeColor=#9D84E8;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Materials CRUD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="280" x="65" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-materials-db" parent="credit-flow-20261216-materials-master" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#F3EEFF;strokeColor=#9D84E8;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Materials DB&lt;/b&gt;&lt;br&gt;generation_tasks, materials, outbox,&lt;br&gt;processing_controls" vertex="1">
+          <mxGeometry height="72" width="280" x="65" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-model-adapter" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#4FA396;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Адаптер моделей&lt;/b&gt;&lt;br&gt;запросы к API моделей" vertex="1">
+          <mxGeometry height="86" width="270" x="3370" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-model-api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F4F7;strokeColor=#98A2B3;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;API моделей&lt;/b&gt;&lt;br&gt;текст / изображения" vertex="1">
+          <mxGeometry height="86" width="240" x="3850" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-campaign-confirm" edge="1" parent="1" source="ogfQgNFzKn8VIwh0FRpD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" target="S6_mN9dCcnFtdUzG-HNY-2" value="кампания + задание подготовки">
+          <mxGeometry relative="1" x="0.35" as="geometry">
+            <mxPoint x="-70" as="offset" />
+            <Array as="points">
+              <mxPoint x="780" y="20" />
+              <mxPoint x="780" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-flow-20261216-relay-read" edge="1" parent="1" source="credit-flow-20261216-relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" target="S6_mN9dCcnFtdUzG-HNY-2" value="outbox">
+          <mxGeometry relative="1" x="0.35" as="geometry">
+            <mxPoint x="100" as="offset" />
+            <Array as="points">
+              <mxPoint x="1450" y="-177" />
+              <mxPoint x="1450" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-flow-20261216-relay-research" edge="1" parent="1" source="credit-flow-20261216-relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;strokeColor=#4A78D6;strokeWidth=2;" target="credit-flow-20261216-research-queue" value="подготовить кампанию">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-research-take" edge="1" parent="1" source="credit-flow-20261216-research-queue" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;strokeColor=#4A78D6;strokeWidth=2;" target="credit-flow-20261216-research" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-relay-text" edge="1" parent="1" source="credit-flow-20261216-relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;strokeColor=#4A78D6;strokeWidth=2;" target="p4-generation-topic" value="сгенерировать вариант">
+          <mxGeometry relative="1" x="0.1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+            <Array as="points">
+              <mxPoint x="1770" y="-265" />
+              <mxPoint x="2950" y="-265" />
+              <mxPoint x="2950" y="-177" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-flow-20261216-research-save" edge="1" parent="1" source="credit-flow-20261216-research" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0.33;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.2;entryDx=0;entryDy=0;fontSize=12;" target="S6_mN9dCcnFtdUzG-HNY-2" value="план + задания генерации;&lt;br&gt;запрет и состояние остановки">
+          <mxGeometry relative="1" x="0.15" as="geometry">
+            <mxPoint y="-15" as="offset" />
+            <Array as="points">
+              <mxPoint x="2560" y="390" />
+              <mxPoint x="1120" y="390" />
+              <mxPoint x="1120" y="538" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Fzo3m9m61vJdJuufkhGP-1" connectable="0" parent="credit-flow-20261216-research-save" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;" value="Text" vertex="1">
+          <mxGeometry relative="1" x="-0.4151" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Fzo3m9m61vJdJuufkhGP-2" connectable="0" parent="credit-flow-20261216-research-save" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;fontStyle=2" value="бд, plans" vertex="1">
+          <mxGeometry relative="1" x="-0.9801" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-flow-20261216-research-credit" edge="1" parent="1" source="credit-flow-20261216-research" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.6;entryDx=0;entryDy=0;fontSize=12;" target="vXlJ6cXJQG6CGa7rQZXt-2" value="резерв вариантов">
+          <mxGeometry relative="1" x="0.35" as="geometry">
+            <mxPoint y="18" as="offset" />
+            <Array as="points">
+              <mxPoint x="2820" y="-177" />
+              <mxPoint x="2820" y="780" />
+              <mxPoint x="2110" y="780" />
+              <mxPoint x="2110" y="665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Fzo3m9m61vJdJuufkhGP-3" connectable="0" parent="credit-flow-20261216-research-credit" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;fontStyle=2" value="credits" vertex="1">
+          <mxGeometry relative="1" x="-0.9557" y="5" as="geometry">
+            <mxPoint x="-14" y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-flow-20261216-text-take" edge="1" parent="1" source="p4-generation-topic" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;strokeColor=#4A78D6;strokeWidth=2;" target="credit-flow-20261216-text-generator" value="подписка текстов">
+          <mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="credit-flow-20261216-image-take" edge="1" parent="1" source="p4-generation-topic" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;strokeColor=#4A78D6;strokeWidth=2;" target="credit-flow-20261216-image-generator" value="подписка изображений">
+          <mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="credit-flow-20261216-materials-internal" edge="1" parent="1" source="credit-flow-20261216-materials-crud" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-materials-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-text-model" edge="1" parent="1" source="credit-flow-20261216-text-generator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-model-adapter" value="">
+          <mxGeometry relative="1" x="0.35" as="geometry">
+            <mxPoint x="-85" as="offset" />
+            <Array as="points">
+              <mxPoint x="3505" y="-65" />
+              <mxPoint x="3280" y="-65" />
+              <mxPoint x="3280" y="513" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-flow-20261216-image-model" edge="1" parent="1" source="credit-flow-20261216-image-generator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-model-adapter" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-flow-20261216-model-request" edge="1" parent="1" source="credit-flow-20261216-model-adapter" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-model-api" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-flow-20261216-credit-adapter" edge="1" parent="1" source="vXlJ6cXJQG6CGa7rQZXt-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.28;entryDx=0;entryDy=0;startArrow=blockThin;startFill=1;fontSize=12;" target="F4UsJ-OUr130t66ZRuRw-1" value="подписка / уведомления">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <mxPoint x="-80" as="offset" />
+            <Array as="points">
+              <mxPoint x="1540" y="692" />
+              <mxPoint x="1540" y="1180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-flow-20261216-adapter-stripe" edge="1" parent="1" source="F4UsJ-OUr130t66ZRuRw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0;exitY=.5;exitDx=0;exitDy=0;entryX=0;entryY=.5;entryDx=0;entryDy=0;startArrow=blockThin;startFill=1;fontSize=12;" target="kY_wWi2KaYeCseyb_CPB-1" value="подписка / уведомления">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-75" as="offset" />
+            <Array as="points">
+              <mxPoint x="770" y="1205" />
+              <mxPoint x="770" y="1339" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publication-stats-20261216-materials-relay" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#4FA396;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Materials Outbox Relay&lt;/b&gt;&lt;br&gt;доставляет события готовности&lt;br&gt;и задачи публикации" vertex="1">
+          <mxGeometry height="86" width="270" x="3950" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-validation-queue" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#D6AD52;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Очередь проверки материалов&lt;/b&gt;" vertex="1">
+          <mxGeometry height="86" width="230" x="4450" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-validator" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCE8FF;strokeColor=#4A78D6;strokeWidth=1.8;fontColor=#0F172A;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Creative Validation&lt;/b&gt;&lt;br&gt;ждёт текст и изображение; проверяет пару" vertex="1">
+          <mxGeometry height="86" width="270" x="4820" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-publication-queue" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#D6AD52;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Очередь публикации&lt;/b&gt;&lt;br&gt;проверенные объявления" vertex="1">
+          <mxGeometry height="86" width="230" x="4450" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-placements-master" parent="1" style="swimlane;startSize=28;fillColor=#FAF7FF;strokeColor=#C9B8F5;strokeWidth=1.2;fontStyle=1;fontSize=12;fontColor=#4C3585;fontFamily=Helvetica;pointerEvents=0;html=1;rounded=1;absoluteArcSize=1;arcSize=8;" value="Мастер-система размещений и статистики" vertex="1">
+          <mxGeometry height="225" width="410" x="2330" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-placements-crud" parent="publication-stats-20261216-placements-master" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F3EEFF;strokeColor=#9D84E8;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Placements CRUD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="280" x="65" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-placements-db" parent="publication-stats-20261216-placements-master" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#F3EEFF;strokeColor=#9D84E8;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Placements DB&lt;/b&gt;&lt;br&gt;placements, placement_controls,&lt;br&gt;ad_statistics, sync_state, outbox" vertex="1">
+          <mxGeometry height="72" width="280" x="65" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-statistics-schedule" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#4FA396;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Планировщик&lt;/b&gt;&lt;br&gt;статусы размещений и статистика" vertex="1">
+          <mxGeometry height="86" width="220" x="3660" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-text-result" edge="1" parent="1" source="credit-flow-20261216-text-generator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-materials-crud" value="текст + событие готовности;&lt;br&gt;запрет и состояние остановки">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-13" as="offset" />
+            <Array as="points">
+              <mxPoint x="3505" y="-285" />
+              <mxPoint x="4055" y="-285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publication-stats-20261216-image-result" edge="1" parent="1" source="credit-flow-20261216-image-generator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.9;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-materials-crud" value="изображение + событие готовности;&lt;br&gt;запрет и состояние остановки">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint x="70" y="40" as="offset" />
+            <Array as="points">
+              <mxPoint x="3750" y="185" />
+              <mxPoint x="3750" y="-44" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publication-stats-20261216-materials-relay-read" edge="1" parent="1" source="publication-stats-20261216-materials-relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-materials-crud" value="outbox">
+          <mxGeometry relative="1" x="0.1" as="geometry">
+            <mxPoint x="110" as="offset" />
+            <Array as="points">
+              <mxPoint x="4320" y="293" />
+              <mxPoint x="4320" y="-64" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publication-stats-20261216-ready-for-check" edge="1" parent="1" source="publication-stats-20261216-materials-relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;strokeColor=#4A78D6;strokeWidth=2;" target="publication-stats-20261216-validation-queue" value="материал готов">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publication-stats-20261216-validate-task" edge="1" parent="1" source="publication-stats-20261216-validation-queue" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;strokeColor=#4A78D6;strokeWidth=2;" target="publication-stats-20261216-validator" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-validation-save" edge="1" parent="1" source="publication-stats-20261216-validator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.2;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-materials-crud" value="материалы, проверка, outbox;&lt;br&gt;запрет и состояние остановки">
+          <mxGeometry relative="1" x="0.2" as="geometry">
+            <mxPoint y="-15" as="offset" />
+            <Array as="points">
+              <mxPoint x="4955" y="170" />
+              <mxPoint x="4360" y="170" />
+              <mxPoint x="4360" y="-78" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publication-stats-20261216-validation-model" edge="1" parent="1" source="publication-stats-20261216-validator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;" target="credit-flow-20261216-model-adapter" value="">
+          <mxGeometry relative="1" x="0.2" as="geometry">
+            <mxPoint y="15" as="offset" />
+            <Array as="points">
+              <mxPoint x="4955" y="650" />
+              <mxPoint x="3505" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publication-stats-20261216-ready-for-publication" edge="1" parent="1" source="publication-stats-20261216-materials-relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;strokeColor=#4A78D6;strokeWidth=2;" target="publication-stats-20261216-publication-queue" value="вариант проверен">
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint y="-14" as="offset" />
+            <Array as="points">
+              <mxPoint x="4260" y="315" />
+              <mxPoint x="4260" y="563" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="publication-stats-20261216-publish-task" edge="1" parent="1" source="publication-stats-20261216-publication-queue" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#4A78D6;strokeWidth=2;fontSize=12;labelBackgroundColor=#FFFFFF;" target="p4-placement-service" value="проверенный вариант">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-publish-api" edge="1" parent="1" source="p4-placement-service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;" target="FhHx3HAY7JDZsxfV9u2Z-1" value="доступ, публикация, остановка, статусы, клики и расходы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-save-placements" edge="1" parent="1" source="p4-placement-service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;" target="publication-stats-20261216-placements-crud" value="размещения и события — транзакция;&lt;br&gt;статистика и загрузка">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-placements-internal" edge="1" parent="1" source="publication-stats-20261216-placements-crud" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;endSize=7;jumpStyle=arc;jumpSize=6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;" target="publication-stats-20261216-placements-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-statistics-tick" edge="1" parent="1" source="publication-stats-20261216-statistics-schedule" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;" target="p4-placement-service" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="publication-stats-20261216-statistics-credit" edge="1" parent="1" source="p4-placement-service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;" target="vXlJ6cXJQG6CGa7rQZXt-2" value="расход показов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-bff-credits" edge="1" parent="1" source="OZvrKdnbGpnSZbOJ89zF-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;endFill=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;jumpStyle=arc;exitX=0.4;exitY=1;entryX=0;entryY=0.5;" target="F4UsJ-OUr130t66ZRuRw-4" value="чтение подписки и лимитов">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="1080" />
+              <mxPoint x="1620" y="1080" />
+              <mxPoint x="1620" y="882" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-bff-credit-service" edge="1" parent="1" source="OZvrKdnbGpnSZbOJ89zF-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;endFill=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;jumpStyle=arc;exitX=0.6;exitY=1;entryX=0;entryY=0.5;" target="vXlJ6cXJQG6CGa7rQZXt-2" value="управление подпиской">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="760" />
+              <mxPoint x="1600" y="760" />
+              <mxPoint x="1600" y="659" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-bff-placements" edge="1" parent="1" source="OZvrKdnbGpnSZbOJ89zF-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;endFill=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;jumpStyle=arc;exitX=0.2;exitY=1;entryX=0;entryY=0.5;" target="publication-stats-20261216-placements-crud" value="чтение размещений и показателей">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="1460" />
+              <mxPoint x="2290" y="1460" />
+              <mxPoint x="2290" y="1096" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-bff-campaigns" edge="1" parent="1" source="OZvrKdnbGpnSZbOJ89zF-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;endFill=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;jumpStyle=arc;exitX=0.8;exitY=1;entryX=0;entryY=0.5;" target="S6_mN9dCcnFtdUzG-HNY-2" value="чтение кампании и плана">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="430" />
+              <mxPoint x="790" y="430" />
+              <mxPoint x="790" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-research-model" edge="1" parent="1" source="credit-flow-20261216-research" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;endFill=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;jumpStyle=arc;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="credit-flow-20261216-model-adapter" value="исследование и план">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2740" y="320" />
+              <mxPoint x="3280" y="320" />
+              <mxPoint x="3280" y="513" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-validation-credit" edge="1" parent="1" source="publication-stats-20261216-validator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;endFill=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=12;fontColor=#5A626E;labelBackgroundColor=#FFFFFF;jumpStyle=arc;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="vXlJ6cXJQG6CGa7rQZXt-2" value="подтвердить расход варианта">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5140" y="293" />
+              <mxPoint x="5140" y="1550" />
+              <mxPoint x="2110" y="1550" />
+              <mxPoint x="2110" y="659" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-plan-contract" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=16;fontSize=15;fontColor=#243247;fillColor=#EDF3FF;strokeColor=#D4DCE7;" value="&lt;b&gt;Кто запускает генерацию&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Campaigns Service&lt;/b&gt; сохраняет принятую кампанию и задание подготовки.&lt;br&gt;&lt;b&gt;Research &amp;amp; Planning&lt;/b&gt; сохраняет план, затем после резерва — ссылки на резервы и задания генерации одной транзакцией.&lt;br&gt;Оба пишут в Campaigns DB через CRUD. &lt;b&gt;Relay&lt;/b&gt; только доставляет уже выбранные задания." vertex="1">
+          <mxGeometry height="230" width="1100" x="1880" y="-540" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-result-contract" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=16;fontSize=15;fontColor=#243247;fillColor=#EDF3FF;strokeColor=#D4DCE7;" value="&lt;b&gt;Готовые варианты и сводные статусы&lt;/b&gt;&lt;br&gt;&lt;br&gt;Очередь публикации → &lt;b&gt;Placement Service&lt;/b&gt;.&lt;br&gt;Placement сохраняет статус + событие в outbox.&lt;br&gt;Placements Relay → очередь изменений → &lt;b&gt;Campaigns Service&lt;/b&gt;.&lt;br&gt;Campaigns обновляет сводку; повторные и устаревшие события не применяет." vertex="1">
+          <mxGeometry height="230" width="1100" x="3370" y="-540" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-queue-question" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=16;fontSize=15;fontColor=#243247;fillColor=#EDF3FF;strokeColor=#D4DCE7;" value="&lt;b&gt;Зафиксировано: N вариантов&lt;/b&gt;&lt;br&gt;&lt;br&gt;N заданий → N текстов + N изображений.&lt;br&gt;Каждое задание доставляется обоим генераторам через независимые долговечные подписки.&lt;br&gt;Каждый подтверждает свою обработку отдельно.&lt;br&gt;Вариант — пара; размещение — её публикация на площадке." vertex="1">
+          <mxGeometry height="250" width="420" x="2860" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-status-question" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=16;fontSize=15;fontColor=#243247;fillColor=#EDF3FF;strokeColor=#D4DCE7;" value="&lt;b&gt;Экран кампании: BFF читает через CRUD&lt;/b&gt;&lt;br&gt;&lt;br&gt;Campaigns CRUD — кампания, исследование, план.&lt;br&gt;Materials CRUD — задачи, материалы, проверка.&lt;br&gt;Placements CRUD — размещения и показатели.&lt;br&gt;Campaigns не копирует статусы подготовки ради экрана." vertex="1">
+          <mxGeometry height="240" width="640" x="750" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-placements-note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=16;fontSize=15;fontColor=#243247;fillColor=#EDF3FF;strokeColor=#D4DCE7;" value="&lt;b&gt;Общее хранилище размещений и статистики&lt;/b&gt;&lt;br&gt;&lt;br&gt;placements — внешние ID и состояния.&lt;br&gt;ad_statistics, sync_state — показатели и загрузка.&lt;br&gt;outbox — изменения статусов и подтверждение остановки.&lt;br&gt;Статус + событие сохраняются одной транзакцией." vertex="1">
+          <mxGeometry height="200" width="410" x="2330" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-placement-service" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCE8FF;strokeColor=#4A78D6;strokeWidth=1.8;fontColor=#0F172A;fontSize=14;fontFamily=Helvetica;" value="&lt;b&gt;Placement Service&lt;/b&gt;&lt;br&gt;публикация, модерация, остановка;&lt;br&gt;сбор статистики и учёт расходов" vertex="1">
+          <mxGeometry height="100" width="300" x="4150" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-campaigns-placement" edge="1" parent="1" source="ogfQgNFzKn8VIwh0FRpD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;jumpStyle=arc;" target="p4-placement-service" value="проверка доступа; остановка кампании">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="1600" />
+              <mxPoint x="4300" y="1600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-placement-campaign-read" edge="1" parent="1" source="p4-placement-service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;jumpStyle=arc;" target="S6_mN9dCcnFtdUzG-HNY-2" value="план и состояние кампании">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4100" y="710" />
+              <mxPoint x="1200" y="710" />
+              <mxPoint x="1200" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-placement-materials" edge="1" parent="1" source="p4-placement-service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;jumpStyle=arc;" target="credit-flow-20261216-materials-crud" value="проверенные материалы">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4370" y="780" />
+              <mxPoint x="4370" y="20" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-stop-contract" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=16;fontSize=15;fillColor=#FFF4D6;strokeColor=#D4DCE7;" value="&lt;b&gt;13. Мягкая остановка кампании&lt;/b&gt;&lt;br&gt;&lt;br&gt;Campaigns сохраняет stopping + stop_request_id + подтверждения в campaigns.&lt;br&gt;Синхронно просит остановиться R&amp;amp;P, оба генератора, Validation и Placement.&lt;br&gt;Каждый сохраняет запрет новых работ. Текущий вызов завершается, следующий этап не запускается.&lt;br&gt;Подготовка: повтор запроса → stopping / stopped.&lt;br&gt;Placement: остановка показов → подтверждение через outbox и очередь.&lt;br&gt;Все пять подтвердили → stopped. Неответившим — повтор.&lt;br&gt;Резервы освобождаем после завершения работ и сверки расходов." vertex="1">
+          <mxGeometry height="370" width="600" x="4500" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-placements-relay" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#4FA396;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Placements Outbox Relay&lt;/b&gt;&lt;br&gt;доставка изменений размещений" vertex="1">
+          <mxGeometry height="90" width="280" x="2870" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-placement-events" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#D6AD52;strokeWidth=1.2;fontColor=#1B1F24;fontSize=13;fontFamily=Helvetica;" value="&lt;b&gt;Очередь изменений размещений&lt;/b&gt;&lt;br&gt;статусы; подтверждение остановки" vertex="1">
+          <mxGeometry height="90" width="280" x="2870" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-placements-outbox-read" edge="1" parent="1" source="p4-placements-relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;jumpStyle=arc;" target="publication-stats-20261216-placements-crud" value="outbox">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2810" y="1315" />
+              <mxPoint x="2810" y="1096" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-placements-events-publish" edge="1" parent="1" source="p4-placements-relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#4A78D6;fontSize=12;labelBackgroundColor=#FFFFFF;jumpStyle=arc;" target="p4-placement-events" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-campaigns-events-consume" edge="1" parent="1" source="p4-placement-events" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#4A78D6;fontSize=12;labelBackgroundColor=#FFFFFF;jumpStyle=arc;" target="ogfQgNFzKn8VIwh0FRpD-1" value="изменения размещений → сводка кампании">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3010" y="1740" />
+              <mxPoint x="700" y="1740" />
+              <mxPoint x="700" y="100" />
+              <mxPoint x="900" y="100" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-bff-materials" edge="1" parent="1" source="OZvrKdnbGpnSZbOJ89zF-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#8A94A6;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.5;entryY=0;jumpStyle=arc;" target="credit-flow-20261216-materials-crud" value="чтение задач, материалов и проверки">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="615" y="-620" />
+              <mxPoint x="4055" y="-620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-stop-0" edge="1" parent="1" source="ogfQgNFzKn8VIwh0FRpD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#C47A24;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=0;entryX=0.5;entryY=0;jumpStyle=arc;" target="credit-flow-20261216-research" value="стоп по campaign_id; ответ stopping / stopped">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="886" y="-720" />
+              <mxPoint x="2605" y="-720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-stop-1" edge="1" parent="1" source="ogfQgNFzKn8VIwh0FRpD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#C47A24;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.38;exitY=0;entryX=0.5;entryY=0;jumpStyle=arc;" target="credit-flow-20261216-text-generator" value="стоп по campaign_id; ответ stopping / stopped">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="928" y="-800" />
+              <mxPoint x="3505" y="-800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-stop-2" edge="1" parent="1" source="ogfQgNFzKn8VIwh0FRpD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#C47A24;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.56;exitY=0;entryX=0.5;entryY=0;jumpStyle=arc;" target="credit-flow-20261216-image-generator" value="стоп по campaign_id; ответ stopping / stopped">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="-880" />
+              <mxPoint x="3505" y="-880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-stop-3" edge="1" parent="1" source="ogfQgNFzKn8VIwh0FRpD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;strokeColor=#C47A24;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.74;exitY=0;entryX=0.5;entryY=0;jumpStyle=arc;" target="publication-stats-20261216-validator" value="стоп по campaign_id; ответ stopping / stopped">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1012" y="-960" />
+              <mxPoint x="4955" y="-960" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
+
 </mxfile>
